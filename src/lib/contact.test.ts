@@ -36,13 +36,13 @@ const minimal: ContactData = {
 };
 
 describe('ruteo de WhatsApp por idioma', () => {
-  it('ES → Venezuela', () => expect(whatsappNumberFor('es')).toBe('584163921625'));
+  it('ES → Venezuela', () => expect(whatsappNumberFor('es')).toBe('584123921625'));
   it('PT → Brasil', () => expect(whatsappNumberFor('pt')).toBe('5592984823591'));
   it('EN → Brasil', () => expect(whatsappNumberFor('en')).toBe('5592984823591'));
 
   it('arma la URL de wa.me con el texto codificado', () => {
-    const url = whatsappUrl('584163921625', 'Hola, soy *Ana*\nMensaje: café & más?');
-    expect(url).toBe('https://wa.me/584163921625?text=Hola%2C%20soy%20*Ana*%0AMensaje%3A%20caf%C3%A9%20%26%20m%C3%A1s%3F');
+    const url = whatsappUrl('584123921625', 'Hola, soy *Ana*\nMensaje: café & más?');
+    expect(url).toBe('https://wa.me/584123921625?text=Hola%2C%20soy%20*Ana*%0AMensaje%3A%20caf%C3%A9%20%26%20m%C3%A1s%3F');
     expect(decodeURIComponent(url.split('text=')[1]!)).toBe('Hola, soy *Ana*\nMensaje: café & más?');
   });
 

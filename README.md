@@ -93,7 +93,7 @@ En [src/data/business.ts](src/data/business.ts):
 
 | Idioma | Destino de WhatsApp |
 |---|---|
-| ES | Venezuela (+58 416…) |
+| ES | Venezuela (+58 412…) |
 | PT | Brasil (+55 92…) |
 | EN | Brasil (+55 92…) |
 

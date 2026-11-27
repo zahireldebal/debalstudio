@@ -21,7 +21,7 @@ async function gotoReady(page: Page, path: string) {
 const opened = (page: Page) => page.evaluate(() => (window as unknown as { __opened: string[] }).__opened);
 
 const cases = [
-  { locale: 'es', plans: 'planes', number: '584163921625', greeting: 'Hola, soy *Ana*', plan: 'Consultar', review: 'Revisar mensaje', wa: 'Contactar por WhatsApp', country: 'Venezuela' },
+  { locale: 'es', plans: 'planes', number: '584123921625', greeting: 'Hola, soy *Ana*', plan: 'Consultar', review: 'Revisar mensaje', wa: 'Contactar por WhatsApp', country: 'Venezuela' },
   { locale: 'pt', plans: 'planos', number: '5592984823591', greeting: 'Olá, sou *Ana*', plan: 'Consultar', review: 'Revisar mensagem', wa: 'Chamar no WhatsApp', country: 'Venezuela' },
   { locale: 'en', plans: 'plans', number: '5592984823591', greeting: "Hi, I'm *Ana*", plan: 'Ask about it', review: 'Review message', wa: 'Contact via WhatsApp', country: 'Venezuela' },
 ] as const;
@@ -125,9 +125,9 @@ test('tarjetas directas: WhatsApp de Venezuela y de Brasil sin mostrar números'
   await gotoReady(page, '/es/#contacto');
   const ve = page.getByRole('link', { name: 'WhatsApp de Debal Studio en Venezuela' });
   const br = page.getByRole('link', { name: 'WhatsApp de Debal Studio en Brasil' });
-  await expect(ve).toHaveAttribute('href', /^https:\/\/wa\.me\/584163921625\?text=/);
+  await expect(ve).toHaveAttribute('href', /^https:\/\/wa\.me\/584123921625\?text=/);
   await expect(br).toHaveAttribute('href', /^https:\/\/wa\.me\/5592984823591\?text=/);
   const text = await page.locator('main').innerText();
-  expect(text).not.toContain('4163921625');
+  expect(text).not.toContain('4123921625');
   expect(text).not.toContain('984823591');
 });

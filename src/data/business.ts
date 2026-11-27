@@ -30,7 +30,7 @@ export type CountryCode = 'VE' | 'BR';
 
 /** Las dos líneas de WhatsApp (el número nunca se muestra en texto, solo detrás de los botones). */
 export const WHATSAPP = {
-  VE: { countryCode: 'VE', city: 'Venezuela', number: '584163921625' },
+  VE: { countryCode: 'VE', city: 'Venezuela', number: '584123921625' },
   BR: { countryCode: 'BR', city: 'Manaus', number: '5592984823591' },
 } as const satisfies Record<CountryCode, { countryCode: CountryCode; city: string; number: string }>;
 
