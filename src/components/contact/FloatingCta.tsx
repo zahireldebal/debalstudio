@@ -6,7 +6,7 @@ import { useContact } from './ContactProvider';
 import { CONTACT_ID, contactHref, type Locale } from '@/i18n/config';
 
 /**
- * Botón flotante "Cuéntame tu proyecto": abre el formulario (no WhatsApp directo).
+ * Botón flotante "Hablemos de tu proyecto": abre el formulario (no WhatsApp directo).
  * Aparece al bajar una pantalla y se esconde cuando la sección de contacto o el footer están a la vista.
  */
 export function FloatingCta({ locale, label }: { locale: Locale; label: string }) {

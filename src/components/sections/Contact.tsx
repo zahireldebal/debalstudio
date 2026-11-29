@@ -20,7 +20,7 @@ export function Contact({ locale, t }: { locale: Locale; t: Dictionary }) {
             <LazyContactForm idPrefix="section" />
           </div>
           <div data-reveal>
-            <PersonCards locale={locale} t={c} common={t.common} />
+            <PersonCards t={c} common={t.common} />
           </div>
         </div>
       </div>

@@ -21,9 +21,9 @@ async function gotoReady(page: Page, path: string) {
 const opened = (page: Page) => page.evaluate(() => (window as unknown as { __opened: string[] }).__opened);
 
 const cases = [
-  { locale: 'es', plans: 'planes', number: '584123921625', greeting: 'Hola, soy *Ana*', plan: 'Consultar', review: 'Revisar mensaje', wa: 'Contactar por WhatsApp', country: 'Venezuela' },
-  { locale: 'pt', plans: 'planos', number: '5592984823591', greeting: 'Olá, sou *Ana*', plan: 'Consultar', review: 'Revisar mensagem', wa: 'Chamar no WhatsApp', country: 'Venezuela' },
-  { locale: 'en', plans: 'plans', number: '5592984823591', greeting: "Hi, I'm *Ana*", plan: 'Ask about it', review: 'Review message', wa: 'Contact via WhatsApp', country: 'Venezuela' },
+  { locale: 'es', plans: 'planes', number: '559286108337', greeting: 'Hola, soy *Ana*', plan: 'Consultar', review: 'Revisar mensaje', wa: 'Contactar por WhatsApp', country: 'Venezuela' },
+  { locale: 'pt', plans: 'planos', number: '559286108337', greeting: 'Olá, sou *Ana*', plan: 'Consultar', review: 'Revisar mensagem', wa: 'Chamar no WhatsApp', country: 'Venezuela' },
+  { locale: 'en', plans: 'plans', number: '559286108337', greeting: "Hi, I'm *Ana*", plan: 'Ask about it', review: 'Review message', wa: 'Contact via WhatsApp', country: 'Venezuela' },
 ] as const;
 
 for (const c of cases) {
@@ -99,7 +99,7 @@ test('enviar por email: Web3Forms (o mailto: sin clave) y borra el borrador', as
   await form.getByRole('button', { name: 'Revisar mensaje' }).click();
 
   await page.getByRole('button', { name: 'Enviar por email' }).click();
-  await expect(page.getByText(/Recibí tu mensaje|Se abrirá tu programa de email/)).toBeVisible();
+  await expect(page.getByText(/Recibimos tu mensaje|Se abrirá tu programa de email/)).toBeVisible();
   if (posted) expect((posted as Record<string, string>).replyto).toBe('ana@example.com');
   // El contenido del email (fecha UTC/ISO, idioma y versión de la política) se prueba en src/lib/contact.test.ts
   expect(await page.evaluate(() => localStorage.getItem('debal:contact-draft'))).toBeNull();
@@ -116,18 +116,16 @@ test('email sin dirección pide el email', async ({ page }) => {
   await form.locator('input[name="privacy"]').check();
   await form.getByRole('button', { name: 'Revisar mensaje' }).click();
   await page.getByRole('button', { name: 'Enviar por email' }).click();
-  await expect(page.getByText('Para responderte por email necesito tu dirección.')).toBeVisible();
+  await expect(page.getByText('Para responderte por email necesitamos tu dirección.')).toBeVisible();
   await expect(page.locator('section input[name="email"]').last()).toBeFocused();
 });
 
-test('tarjetas directas: WhatsApp de Venezuela y de Brasil sin mostrar números', async ({ page }) => {
+test('botón directo: un solo WhatsApp Business, sin mostrar el número', async ({ page }) => {
   await setup(page);
   await gotoReady(page, '/es/#contacto');
-  const ve = page.getByRole('link', { name: 'WhatsApp de Debal Studio en Venezuela' });
-  const br = page.getByRole('link', { name: 'WhatsApp de Debal Studio en Brasil' });
-  await expect(ve).toHaveAttribute('href', /^https:\/\/wa\.me\/584123921625\?text=/);
-  await expect(br).toHaveAttribute('href', /^https:\/\/wa\.me\/5592984823591\?text=/);
+  const wa = page.getByRole('link', { name: 'WhatsApp de Debal Studio' });
+  await expect(wa).toHaveCount(1);
+  await expect(wa).toHaveAttribute('href', /^https:\/\/wa\.me\/559286108337\?text=/);
   const text = await page.locator('main').innerText();
-  expect(text).not.toContain('4123921625');
-  expect(text).not.toContain('984823591');
+  expect(text).not.toContain('86108337');
 });

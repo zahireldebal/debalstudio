@@ -1,4 +1,3 @@
-import type { CountryCode } from '@/data/business';
 
 export const LOCALES = ['es', 'pt', 'en'] as const;
 export type Locale = (typeof LOCALES)[number];
@@ -11,9 +10,6 @@ export const HREFLANG: Record<Locale, string> = { es: 'es', pt: 'pt-BR', en: 'en
 export const OG_LOCALE: Record<Locale, string> = { es: 'es_VE', pt: 'pt_BR', en: 'en_US' };
 export const LOCALE_LABEL: Record<Locale, string> = { es: 'Español', pt: 'Português', en: 'English' };
 
-/** Ruteo de WhatsApp según idioma: ES → Venezuela; PT y EN → Brasil. */
-export const CONTACT_LINE: Record<Locale, CountryCode> = { es: 'VE', pt: 'BR', en: 'BR' };
-
 /** Bandera de cada idioma en los selectores (ES → Venezuela, PT → Brasil, EN → Estados Unidos). */
 export const LOCALE_FLAG: Record<Locale, 'VE' | 'BR' | 'US'> = { es: 'VE', pt: 'BR', en: 'US' };
 
@@ -25,9 +21,9 @@ export const PAGE_KEYS = ['services', 'process', 'plans', 'projects', 'faq'] as 
 export type PageKey = (typeof PAGE_KEYS)[number];
 
 export const PAGE_SLUGS: Record<Locale, Record<PageKey, string>> = {
-  es: { services: 'servicios', process: 'proceso', plans: 'planes', projects: 'proyectos', faq: 'preguntas' },
-  pt: { services: 'servicos', process: 'processo', plans: 'planos', projects: 'projetos', faq: 'perguntas' },
-  en: { services: 'services', process: 'process', plans: 'plans', projects: 'projects', faq: 'faq' },
+  es: { services: 'servicios', process: 'proceso', plans: 'planes', projects: 'trabajos', faq: 'preguntas' },
+  pt: { services: 'servicos', process: 'processo', plans: 'planos', projects: 'trabalhos', faq: 'perguntas' },
+  en: { services: 'services', process: 'process', plans: 'plans', projects: 'work', faq: 'faq' },
 };
 
 export const pageKeyFromSlug = (locale: Locale, slug: string): PageKey | undefined =>

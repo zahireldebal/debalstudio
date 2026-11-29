@@ -1,6 +1,6 @@
 # Debal Studio · Sitio web
 
-Sitio de Debal Studio, el estudio de diseño y desarrollo web de Zahir Alfonso Mora (Brasil · Venezuela), en español, portugués e inglés.
+Sitio de Debal Studio, el estudio de diseño y desarrollo web de Zahir Alfonso El Debal Mora (Brasil · Venezuela), en español, portugués e inglés.
 Next.js (App Router) con exportación estática, publicado en Cloudflare Workers (recursos estáticos).
 
 - **Stack:** Next.js 16, TypeScript, Tailwind CSS 4, GSAP (ScrollTrigger y SplitText), Lenis, React Hook Form + Zod.
@@ -64,7 +64,7 @@ NuevoLogo/             PNG originales del logo (referencia para build-logo.mjs)
 
 - **Todos los textos** del sitio están en [src/i18n/es.ts](src/i18n/es.ts), [src/i18n/pt.ts](src/i18n/pt.ts) y [src/i18n/en.ts](src/i18n/en.ts). No hay texto escrito directamente en los componentes.
 - `es.ts` es la base (español neutro, con tuteo): `pt.ts` y `en.ts` tienen que tener exactamente las mismas claves. Si falta o sobra una, el build falla.
-- **Voz:** primera persona del singular ("te respondo", "diseño y programo") o la marca ("En Debal Studio…"). Es un estudio unipersonal.
+- **Voz:** de empresa, en primera persona del plural ("te responderemos", "diseñamos y desarrollamos") o con la marca ("En Debal Studio…"), con tono profesional.
 - **Políticas legales:** en [src/i18n/legal/](src/i18n/legal/). Admiten `{email}`, `{version}` y `{date}`.
 - **Páginas y rutas por idioma** (todo en [src/i18n/config.ts](src/i18n/config.ts)):
   - El inicio (`/es/`) muestra solo el logo animado y el contacto (`/es/#contacto`, ancla en `CONTACT_ID`).
@@ -83,21 +83,13 @@ En [src/data/business.ts](src/data/business.ts):
 
 | Dato | Dónde |
 |---|---|
-| WhatsApp de Venezuela y de Brasil (solo dígitos, formato internacional) | `WHATSAPP` |
+| WhatsApp Business (un solo número para todos los idiomas; solo dígitos, formato internacional) | `WHATSAPP_NUMBER` |
 | Email de contacto y de privacidad | `BUSINESS.email` |
 | Instagram (vacío hasta que exista la cuenta; al completarlo aparece en el footer y el JSON-LD) | `BUSINESS.instagram` y `BUSINESS.instagramHandle` |
 | URL pública del sitio | `SITE_URL` |
 | Versión y fecha de la Política de Privacidad | `PRIVACY_POLICY` |
 
-**Ruteo del formulario según el idioma del sitio:**
-
-| Idioma | Destino de WhatsApp |
-|---|---|
-| ES | Venezuela (+58 412…) |
-| PT | Brasil (+55 92…) |
-| EN | Brasil (+55 92…) |
-
-El ruteo se define en `CONTACT_LINE`, en [src/i18n/config.ts](src/i18n/config.ts). Los números nunca se muestran en texto, solo detrás de los botones.
+**WhatsApp:** el formulario, la tarjeta de contacto y el JSON-LD usan el mismo número de WhatsApp Business (+55 92…) en los tres idiomas. El número nunca se muestra en texto, solo detrás de los botones.
 
 ## Formulario: WhatsApp y email
 
@@ -112,12 +104,14 @@ El ruteo se define en `CONTACT_LINE`, en [src/i18n/config.ts](src/i18n/config.ts
 - El borrador del formulario se guarda en el `localStorage` de la persona y se borra al enviar.
 - Toda la lógica está en [src/lib/contact.ts](src/lib/contact.ts), con tests en `contact.test.ts`.
 
-## Activar el portafolio
+## Trabajos (portafolio)
 
-1. Agregar los proyectos (publicados **con permiso del cliente**) en [src/data/projects.ts](src/data/projects.ts), con su imagen en `public/projects/`.
-2. Poner `SHOW_PROJECTS = true`.
+La página `/es/trabajos/` (`/pt/trabalhos/`, `/en/work/`) muestra los proyectos de [src/data/projects.ts](src/data/projects.ts), con su link en el menú y su entrada en el sitemap. Para agregar uno (publicado **con permiso del cliente**):
 
-La página `/es/proyectos/` (y sus versiones en pt y en), su link en el menú y su entrada en el sitemap aparecen solos.
+1. Agregar el proyecto en `PROJECTS`: nombre, URL, año, etiquetas y descripción en los tres idiomas.
+2. Poner su imagen en `public/projects/<id>.webp` (1600 × 1000) y `<id>-800.webp`. Las actuales son capturas del sitio publicado en escritorio, con la versión de celular superpuesta.
+
+Con `SHOW_PROJECTS = false` la página y el link desaparecen.
 
 ## Diseño y animaciones
 

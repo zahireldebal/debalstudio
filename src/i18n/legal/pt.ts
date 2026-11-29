@@ -8,19 +8,19 @@ const legal: LegalContent = {
   privacy: {
     description: 'Quais dados o site do Debal Studio coleta, para que são usados, com quem são compartilhados e como exercer seus direitos (LGPD).',
     intro:
-      'Esta política explica, em linguagem clara, quais informações recebo quando você usa este site, para que as uso e quais são os seus direitos. Em resumo: só recebo os dados que você escreve no formulário de contato, e apenas se decidir enviá-lo.',
+      'Esta política explica, em linguagem clara, quais informações recebemos quando você usa este site, para que as usamos e quais são os seus direitos. Em resumo: só recebemos os dados que você escreve no formulário de contato, e apenas se decidir enviá-lo.',
     sections: [
       {
         id: 'controlador',
         title: 'Quem é o controlador',
         blocks: [
-          'Debal Studio é o nome comercial com o qual Zahir Alfonso Mora presta serviços de design e desenvolvimento web como profissional independente. Atua no Brasil (Manaus) e na Venezuela.',
-          'Zahir Alfonso Mora é o controlador dos dados recebidos por este site e o canal de contato para qualquer solicitação sobre os seus dados pessoais: {email}.',
+          'Debal Studio é o nome comercial com o qual Zahir Alfonso El Debal Mora presta serviços de design e desenvolvimento web. Atuamos no Brasil (Manaus) e na Venezuela.',
+          'Zahir Alfonso El Debal Mora é o controlador dos dados recebidos por este site e o canal de contato para qualquer solicitação sobre os seus dados pessoais: {email}.',
         ],
       },
       {
         id: 'dados',
-        title: 'Quais dados coleto',
+        title: 'Quais dados coletamos',
         blocks: [
           'Apenas os dados do formulário de contato, e só se você enviá-lo:',
           [
@@ -31,15 +31,15 @@ const legal: LegalContent = {
             'A mensagem que você escrever.',
           ],
           'Se você enviar a consulta por e-mail, são incluídos automaticamente a data e a hora do envio, o idioma do site e a versão desta política que você aceitou. Essas informações são o registro do seu consentimento.',
-          'Se escolher o WhatsApp, o site apenas abre o seu aplicativo com a mensagem pronta: o envio é feito por você, da sua conta, e a mensagem chega como qualquer outra conversa.',
-          'Não uso cookies de rastreamento nem de publicidade (ver a Política de Cookies). Se o site medir visitas, usa o Cloudflare Web Analytics, que não usa cookies e mostra apenas números agregados.',
+          'Se escolher o WhatsApp, o site apenas abre o seu aplicativo com a mensagem pronta: o envio é feito por você, da sua conta, e a mensagem chega até nós como qualquer outra conversa.',
+          'Não usamos cookies de rastreamento nem de publicidade (ver a Política de Cookies). Se o site medir visitas, usa o Cloudflare Web Analytics, que não usa cookies e mostra apenas números agregados.',
         ],
       },
       {
         id: 'finalidade',
-        title: 'Para que uso os dados',
+        title: 'Para que usamos os dados',
         blocks: [
-          'Uso os seus dados apenas para responder à sua consulta e, se você pedir, preparar uma proposta e um orçamento. Não uso para enviar publicidade, não vendo e não cedo a terceiros para fins comerciais.',
+          'Usamos os seus dados apenas para responder à sua consulta e, se você solicitar, preparar uma proposta e um orçamento. Não os usamos para enviar publicidade, não os vendemos e não os cedemos a terceiros para fins comerciais.',
         ],
       },
       {
@@ -63,11 +63,11 @@ const legal: LegalContent = {
       },
       {
         id: 'retencao',
-        title: 'Por quanto tempo guardo',
+        title: 'Por quanto tempo guardamos',
         blocks: [
           [
-            'Se a sua consulta não resultar em contratação, guardo os seus dados por até 12 meses desde o último contato e depois os elimino.',
-            'Se trabalharmos juntos, guardo enquanto durar a relação e pelos prazos exigidos pela lei aplicável (por exemplo, para fins fiscais), conforme os artigos 15 e 16 da LGPD.',
+            'Se a sua consulta não resultar em contratação, guardamos os seus dados por até 12 meses desde o último contato e depois os eliminamos.',
+            'Se trabalharmos juntos, guardamos enquanto durar a relação e pelos prazos exigidos pela lei aplicável (por exemplo, para fins fiscais), conforme os artigos 15 e 16 da LGPD.',
           ],
           'Você pode pedir a eliminação antes a qualquer momento (ver "Seus direitos").',
         ],
@@ -76,10 +76,10 @@ const legal: LegalContent = {
         id: 'terceiros',
         title: 'Com quem são compartilhados',
         blocks: [
-          'Para o site funcionar, uso estes fornecedores, que tratam apenas o necessário para prestar o serviço:',
+          'Para o site funcionar, usamos estes fornecedores, que tratam apenas o necessário para prestar o serviço:',
           [
-            'Web3Forms (Web3Creative, Índia): recebe o formulário quando você escolhe "Enviar por e-mail" e o encaminha para mim por e-mail. Segundo a documentação, não guarda o conteúdo dos formulários, seus servidores ficam nos Estados Unidos e os registros técnicos, que podem incluir dados como o endereço IP, são apagados periodicamente.',
-            'Gmail (Google): é o meu provedor de e-mail. Recebe e armazena as mensagens que você me envia por e-mail e as minhas respostas.',
+            'Web3Forms (Web3Creative, Índia): recebe o formulário quando você escolhe "Enviar por e-mail" e o encaminha para nós por e-mail. Segundo a documentação, não guarda o conteúdo dos formulários, seus servidores ficam nos Estados Unidos e os registros técnicos, que podem incluir dados como o endereço IP, são apagados periodicamente.',
+            'Gmail (Google): é o nosso provedor de e-mail. Recebe e armazena as mensagens que você nos envia por e-mail e as nossas respostas.',
             'WhatsApp (Meta): só se você escolher esse canal. A mensagem é enviada por você, pelo seu aplicativo, sob as condições do WhatsApp.',
             'Cloudflare: hospeda o site e, se estiver ativa, fornece a análise de visitas sem cookies (ver a Política de Cookies).',
           ],
@@ -107,7 +107,7 @@ const legal: LegalContent = {
             'Informação sobre com quem os dados foram compartilhados e sobre a possibilidade de não dar consentimento e suas consequências.',
             'Revogação do consentimento.',
           ],
-          'Para exercer esses direitos, escreva para {email} a partir do e-mail que você usou ou informando os dados da sua consulta. Respondo nos prazos previstos na lei aplicável.',
+          'Para exercer esses direitos, escreva para {email} a partir do e-mail que você usou ou informando os dados da sua consulta. Respondemos nos prazos previstos na lei aplicável.',
           'Se entender que o seu pedido não foi bem atendido, você pode apresentar uma reclamação à Autoridade Nacional de Proteção de Dados (ANPD).',
         ],
       },
@@ -121,13 +121,13 @@ const legal: LegalContent = {
       {
         id: 'menores',
         title: 'Menores de idade',
-        blocks: ['Este site é voltado a negócios e profissionais. Não coleto intencionalmente dados de menores de 18 anos.'],
+        blocks: ['Este site é voltado a negócios e profissionais. Não coletamos intencionalmente dados de menores de 18 anos.'],
       },
       {
         id: 'mudancas',
         title: 'Mudanças nesta política',
         blocks: [
-          'Se eu mudar esta política, publico a nova versão nesta página com número e data. Versão vigente: {version} ({date}).',
+          'Se mudarmos esta política, publicamos a nova versão nesta página com número e data. Versão vigente: {version} ({date}).',
         ],
       },
       {
@@ -144,9 +144,9 @@ const legal: LegalContent = {
       'Curto e claro: este site não usa cookies de rastreamento nem de publicidade. Ele só guarda no seu navegador alguns dados essenciais para funcionar bem, e esses dados não saem do seu dispositivo.',
     sections: [
       {
-        id: 'o-que-nao-uso',
-        title: 'O que não uso',
-        blocks: ['Não uso Google Analytics, Google Tag Manager, pixels de redes sociais nem cookies de publicidade ou de perfilamento.'],
+        id: 'o-que-nao-usamos',
+        title: 'O que não usamos',
+        blocks: ['Não usamos Google Analytics, Google Tag Manager, pixels de redes sociais nem cookies de publicidade ou de perfilamento.'],
       },
       {
         id: 'armazenamento',
@@ -202,7 +202,7 @@ const legal: LegalContent = {
         id: 'uso',
         title: 'Uso do site',
         blocks: [
-          'Este site apresenta os serviços do Debal Studio, o estúdio de design e desenvolvimento web de Zahir Alfonso Mora. Você pode navegar livremente e usar o formulário para fazer consultas. Peço que não o use para enviar conteúdo ilegal, ofensivo ou automatizado (spam).',
+          'Este site apresenta os serviços do Debal Studio, o estúdio de design e desenvolvimento web de Zahir Alfonso El Debal Mora. Você pode navegar livremente e usar o formulário para fazer consultas. Pedimos que não o use para enviar conteúdo ilegal, ofensivo ou automatizado (spam).',
         ],
       },
       {
@@ -230,7 +230,7 @@ const legal: LegalContent = {
         id: 'responsabilidade',
         title: 'Limitação de responsabilidade',
         blocks: [
-          'Faço o possível para que o site funcione bem e as informações estejam corretas, mas não posso garantir que esteja sempre disponível ou livre de erros.',
+          'Fazemos o possível para que o site funcione bem e as informações estejam corretas, mas não podemos garantir que esteja sempre disponível ou livre de erros.',
           'Na medida permitida pela lei, o Debal Studio não responde por danos decorrentes do uso do site ou da impossibilidade de usá-lo, salvo em casos de dolo ou culpa grave. Isso não limita os direitos que a lei reconhece a você como consumidor.',
         ],
       },
@@ -244,7 +244,7 @@ const legal: LegalContent = {
       {
         id: 'mudancas-termos',
         title: 'Mudanças e contato',
-        blocks: ['Posso atualizar estas condições; a data da última versão aparece acima. Para qualquer dúvida, escreva para {email}.'],
+        blocks: ['Podemos atualizar estas condições; a data da última versão aparece acima. Para qualquer dúvida, escreva para {email}.'],
       },
       {
         id: 'nota',

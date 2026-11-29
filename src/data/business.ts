@@ -1,20 +1,19 @@
 /**
- * Datos del negocio. Todo lo que cambie (URL, email, números, redes) se edita acá.
- * Los números de WhatsApp van en formato internacional, solo dígitos (wa.me).
+ * Datos del negocio. Todo lo que cambie (URL, email, número, redes) se edita acá.
+ * El número de WhatsApp va en formato internacional, solo dígitos (wa.me).
  */
 
 /**
- * URL pública del sitio, sin barra final. Por defecto, la de Cloudflare Workers.
- * Al conectar el dominio no hace falta tocar código: cargar NEXT_PUBLIC_SITE_URL=https://debalstudio.com
- * en Cloudflare (Settings → Build → Variables and secrets) y volver a desplegar.
+ * URL pública del sitio, sin barra final. En Cloudflare se define con NEXT_PUBLIC_SITE_URL
+ * (Settings → Build → Variables and secrets); si no está, se usa el dominio propio.
  */
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://debalstudio.zahireldebal.workers.dev').replace(/\/+$/, '');
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://debalstudio.com').replace(/\/+$/, '');
 
 export const BUSINESS = {
   name: 'Debal Studio',
-  /** Responsable (estudio unipersonal). */
-  owner: 'Zahir Alfonso Mora',
-  legalName: 'Debal Studio — Zahir Alfonso Mora',
+  /** Responsable del estudio. */
+  owner: 'Zahir Alfonso El Debal Mora',
+  legalName: 'Debal Studio — Zahir Alfonso El Debal Mora',
   /** Email de contacto y de privacidad. */
   email: 'infodebalstudio@gmail.com',
   /**
@@ -26,19 +25,21 @@ export const BUSINESS = {
   foundingYear: 2026,
 } as const;
 
-export type CountryCode = 'VE' | 'BR';
+/**
+ * WhatsApp Business del estudio: un solo número para Brasil, Venezuela y el resto del mundo.
+ * El número nunca se muestra en texto, solo detrás de los botones.
+ */
+export const WHATSAPP_NUMBER = '559286108337';
 
-/** Las dos líneas de WhatsApp (el número nunca se muestra en texto, solo detrás de los botones). */
-export const WHATSAPP = {
-  VE: { countryCode: 'VE', city: 'Venezuela', number: '584123921625' },
-  BR: { countryCode: 'BR', city: 'Manaus', number: '5592984823591' },
-} as const satisfies Record<CountryCode, { countryCode: CountryCode; city: string; number: string }>;
+/** Países donde opera el estudio (banderas de la tarjeta de WhatsApp y JSON-LD). */
+export const SERVICE_COUNTRIES = ['BR', 'VE'] as const;
+export type CountryCode = (typeof SERVICE_COUNTRIES)[number];
 
 /** Versión vigente de la Política de Privacidad (se registra en cada envío de email). */
-export const PRIVACY_POLICY = { version: '2.0', date: '2026-11-27' } as const;
+export const PRIVACY_POLICY = { version: '2.1', date: '2026-11-29' } as const;
 
 /** Fecha de última actualización de los textos legales. */
-export const LEGAL_UPDATED = '2026-11-27';
+export const LEGAL_UPDATED = '2026-11-29';
 
 /** Indica si el email de contacto ya fue configurado. */
 export const hasContactEmail = () => !BUSINESS.email.startsWith('[');

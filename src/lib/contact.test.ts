@@ -36,17 +36,17 @@ const minimal: ContactData = {
 };
 
 describe('ruteo de WhatsApp por idioma', () => {
-  it('ES → Venezuela', () => expect(whatsappNumberFor('es')).toBe('584123921625'));
-  it('PT → Brasil', () => expect(whatsappNumberFor('pt')).toBe('5592984823591'));
-  it('EN → Brasil', () => expect(whatsappNumberFor('en')).toBe('5592984823591'));
+  it('un solo número (WhatsApp Business) para los tres idiomas', () => {
+    for (const l of ['es', 'pt', 'en'] as const) expect(whatsappNumberFor(l)).toBe('559286108337');
+  });
 
   it('arma la URL de wa.me con el texto codificado', () => {
-    const url = whatsappUrl('584123921625', 'Hola, soy *Ana*\nMensaje: café & más?');
-    expect(url).toBe('https://wa.me/584123921625?text=Hola%2C%20soy%20*Ana*%0AMensaje%3A%20caf%C3%A9%20%26%20m%C3%A1s%3F');
+    const url = whatsappUrl('559286108337', 'Hola, soy *Ana*\nMensaje: café & más?');
+    expect(url).toBe('https://wa.me/559286108337?text=Hola%2C%20soy%20*Ana*%0AMensaje%3A%20caf%C3%A9%20%26%20m%C3%A1s%3F');
     expect(decodeURIComponent(url.split('text=')[1]!)).toBe('Hola, soy *Ana*\nMensaje: café & más?');
   });
 
-  it('sin texto, solo el número', () => expect(whatsappUrl('+55 92 98482-3591')).toBe('https://wa.me/5592984823591'));
+  it('sin texto, solo el número', () => expect(whatsappUrl('+55 92 8610-8337')).toBe('https://wa.me/559286108337'));
 });
 
 describe('mensaje en español', () => {
@@ -132,9 +132,9 @@ describe('validación', () => {
 describe('email', () => {
   const now = new Date('2026-11-17T21:04:05.000Z');
   it.each<[Locale, string, string]>([
-    ['es', 'privacidad v2.0 · 2026-11-27', 'es'],
-    ['pt', 'privacidade v2.0 · 2026-11-27', 'pt-BR'],
-    ['en', 'privacy v2.0 · 2026-11-27', 'en'],
+    ['es', 'privacidad v2.1 · 2026-11-29', 'es'],
+    ['pt', 'privacidade v2.1 · 2026-11-29', 'pt-BR'],
+    ['en', 'privacy v2.1 · 2026-11-29', 'en'],
   ])('%s: incluye fecha UTC e ISO, idioma y versión de la política', (locale, version, lang) => {
     const p = buildEmailPayload(full, getDictionary(locale), locale, now);
     expect(p.message).toContain('2026-11-17 21:04:05 UTC');
@@ -166,7 +166,7 @@ describe('email', () => {
     expect(r).toEqual({ ok: true, via: 'web3forms' });
     const body = JSON.parse(fetcher.mock.calls[0]![1].body);
     expect(body.access_key).toBe('clave-de-prueba');
-    expect(body.message).toContain('privacidad v2.0');
+    expect(body.message).toContain('privacidad v2.1');
   });
 
   it('informa el error si Web3Forms falla', async () => {

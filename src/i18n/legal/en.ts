@@ -8,19 +8,19 @@ const legal: LegalContent = {
   privacy: {
     description: 'What data the Debal Studio website collects, what it is used for, who it is shared with and how to exercise your rights in Venezuela and Brazil.',
     intro:
-      'This policy explains, in plain language, what information I receive when you use this site, what I use it for and what your rights are. In short: I only receive the data you type into the contact form, and only if you choose to send it.',
+      'This policy explains, in plain language, what information we receive when you use this site, what we use it for and what your rights are. In short: we only receive the data you type into the contact form, and only if you choose to send it.',
     sections: [
       {
         id: 'controller',
         title: 'Who is responsible',
         blocks: [
-          'Debal Studio is the trade name under which Zahir Alfonso Mora provides web design and development services as an independent professional, operating in Brazil (Manaus) and Venezuela.',
-          'Zahir Alfonso Mora is the controller of the data received through this site. For anything related to your personal data, write to {email}.',
+          'Debal Studio is the trade name under which Zahir Alfonso El Debal Mora provides web design and development services. We operate in Brazil (Manaus) and Venezuela.',
+          'Zahir Alfonso El Debal Mora is the controller of the data received through this site. For anything related to your personal data, write to {email}.',
         ],
       },
       {
         id: 'data',
-        title: 'What data I collect',
+        title: 'What data we collect',
         blocks: [
           'Only the data in the contact form, and only if you send it:',
           [
@@ -31,15 +31,15 @@ const legal: LegalContent = {
             'The message you write.',
           ],
           'If you send your enquiry by email, the date and time of sending, the site language and the version of this policy you accepted are added automatically. That information is the record of your consent.',
-          'If you choose WhatsApp, the site only opens your app with the message ready: you send it yourself, from your own account, and it reaches me like any other chat.',
-          'I do not use tracking or advertising cookies (see the Cookie Policy). If the site measures visits, it uses Cloudflare Web Analytics, which uses no cookies and only shows aggregate figures.',
+          'If you choose WhatsApp, the site only opens your app with the message ready: you send it yourself, from your own account, and it reaches us like any other chat.',
+          'We do not use tracking or advertising cookies (see the Cookie Policy). If the site measures visits, it uses Cloudflare Web Analytics, which uses no cookies and only shows aggregate figures.',
         ],
       },
       {
         id: 'purpose',
-        title: 'What I use it for',
+        title: 'What we use it for',
         blocks: [
-          'I use your data only to answer your enquiry and, if you ask, to prepare a proposal and a quote. I do not use it to send you advertising, I do not sell it and I do not share it with third parties for commercial purposes.',
+          'We use your data only to answer your enquiry and, if you ask, to prepare a proposal and a quote. We do not use it to send you advertising, we do not sell it and we do not share it with third parties for commercial purposes.',
         ],
       },
       {
@@ -52,7 +52,7 @@ const legal: LegalContent = {
             'Article 60: protection of your honour, private life, privacy, image, confidentiality and reputation, and limits on the use of information technology to guarantee them.',
             'The Special Law against Computer Crimes (2001), which penalises, among other conduct, violating the privacy of personal data or information.',
           ],
-          'I process your data with your consent, given by ticking the "I accept the Privacy Policy" box and sending the form, and only for the purpose described above.',
+          'We process your data with your consent, given by ticking the "I accept the Privacy Policy" box and sending the form, and only for the purpose described above.',
         ],
       },
       {
@@ -69,23 +69,23 @@ const legal: LegalContent = {
       },
       {
         id: 'retention',
-        title: 'How long I keep it',
+        title: 'How long we keep it',
         blocks: [
           [
-            'If your enquiry does not lead to a project, I keep your data for up to 12 months from the last contact and then delete it.',
-            'If we work together, I keep it for as long as the relationship lasts and for any period required by applicable law (for example, for invoicing).',
+            'If your enquiry does not lead to a project, we keep your data for up to 12 months from the last contact and then delete it.',
+            'If we work together, we keep it for as long as the relationship lasts and for any period required by applicable law (for example, for invoicing).',
           ],
-          'You can ask me to delete it sooner at any time (see "Your rights").',
+          'You can ask us to delete it sooner at any time (see "Your rights").',
         ],
       },
       {
         id: 'third-parties',
         title: 'Who it is shared with',
         blocks: [
-          'To run the site I use these providers, which process only what they need to provide their service:',
+          'To run the site we use these providers, which process only what they need to provide their service:',
           [
-            'Web3Forms (Web3Creative, India): receives the form when you choose "Send by email" and forwards it to me by email. According to its documentation, it does not store form content, its servers are in the United States and its technical logs, which may include data such as your IP address, are deleted periodically.',
-            'Gmail (Google): my email provider. It receives and stores the messages you send me by email and my replies.',
+            'Web3Forms (Web3Creative, India): receives the form when you choose "Send by email" and forwards it to us by email. According to its documentation, it does not store form content, its servers are in the United States and its technical logs, which may include data such as your IP address, are deleted periodically.',
+            'Gmail (Google): our email provider. It receives and stores the messages you send us by email and our replies.',
             'WhatsApp (Meta): only if you choose that channel. You send the message from your own app, under WhatsApp’s terms.',
             'Cloudflare: hosts the site and, if enabled, provides cookie-free analytics (see the Cookie Policy).',
           ],
@@ -103,16 +103,16 @@ const legal: LegalContent = {
         id: 'rights',
         title: 'Your rights',
         blocks: [
-          'You can ask me at any time for:',
+          'You can ask us at any time for:',
           [
-            'Confirmation and access: whether I hold data about you and what it is.',
+            'Confirmation and access: whether we hold data about you and what it is.',
             'Update and correction of inaccurate, incomplete or outdated data.',
             'Deletion or destruction of your data.',
-            'Information about who I share it with and about the option of not giving consent and its consequences.',
+            'Information about who we share it with and about the option of not giving consent and its consequences.',
             'Withdrawal of consent and objection.',
             'If you are in Brazil, also: anonymisation or blocking of unnecessary or excessive data, and portability (LGPD, Article 18).',
           ],
-          'To exercise them, write to {email} from the email you used, or include the details of your enquiry. I reply within the time limits set by applicable law.',
+          'To exercise them, write to {email} from the email you used, or include the details of your enquiry. We reply within the time limits set by applicable law.',
           'If you are in Brazil and feel your request was not handled properly, you can complain to the National Data Protection Authority (ANPD). In Venezuela, you can bring a habeas data action before the courts under Article 28 of the Constitution.',
         ],
       },
@@ -124,12 +124,12 @@ const legal: LegalContent = {
       {
         id: 'minors',
         title: 'Minors',
-        blocks: ['This site is aimed at businesses and professionals. I do not knowingly collect data from anyone under 18.'],
+        blocks: ['This site is aimed at businesses and professionals. We do not knowingly collect data from anyone under 18.'],
       },
       {
         id: 'changes',
         title: 'Changes to this policy',
-        blocks: ['If I change this policy, I will publish the new version on this page with its number and date. Current version: {version} ({date}).'],
+        blocks: ['If we change this policy, we will publish the new version on this page with its number and date. Current version: {version} ({date}).'],
       },
       {
         id: 'note',
@@ -145,8 +145,8 @@ const legal: LegalContent = {
       'Short and simple: this site uses no tracking or advertising cookies. It only stores a few essential items in your browser so it works properly, and that data never leaves your device.',
     sections: [
       {
-        id: 'what-i-dont-use',
-        title: 'What I don’t use',
+        id: 'what-we-dont-use',
+        title: 'What we don’t use',
         blocks: ['No Google Analytics, no Google Tag Manager, no social media pixels and no advertising or profiling cookies.'],
       },
       {
@@ -203,7 +203,7 @@ const legal: LegalContent = {
         id: 'use',
         title: 'Using the site',
         blocks: [
-          'This site presents the services of Debal Studio, the web design and development studio of Zahir Alfonso Mora. You can browse it freely and use the form to send enquiries. Please do not use it to send illegal, offensive or automated content (spam).',
+          'This site presents the services of Debal Studio, the web design and development studio of Zahir Alfonso El Debal Mora. You can browse it freely and use the form to send enquiries. Please do not use it to send illegal, offensive or automated content (spam).',
         ],
       },
       {
@@ -231,7 +231,7 @@ const legal: LegalContent = {
         id: 'liability',
         title: 'Limitation of liability',
         blocks: [
-          'I do my best to keep the site working and its information accurate, but I cannot guarantee it will always be available or error-free.',
+          'We do our best to keep the site working and its information accurate, but we cannot guarantee it will always be available or error-free.',
           'To the extent permitted by law, Debal Studio is not liable for damages arising from the use of, or inability to use, the site, except in cases of wilful misconduct or gross negligence. This does not limit any rights you have as a consumer.',
         ],
       },
@@ -245,7 +245,7 @@ const legal: LegalContent = {
       {
         id: 'changes-terms',
         title: 'Changes and contact',
-        blocks: ['I may update these terms; the date of the latest version is shown above. For any questions, write to {email}.'],
+        blocks: ['We may update these terms; the date of the latest version is shown above. For any questions, write to {email}.'],
       },
       {
         id: 'note',

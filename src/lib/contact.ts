@@ -2,15 +2,15 @@
  * Lógica del formulario de contacto: validación, armado del mensaje, ruteo de
  * WhatsApp por idioma y envío por email (Web3Forms, con respaldo mailto:).
  *
- * Ruteo: ES → WhatsApp de Venezuela · PT y EN → WhatsApp de Brasil.
+ * WhatsApp: un solo número (WhatsApp Business) para todos los idiomas.
  */
 import { z } from 'zod';
 import type { Dictionary } from '@/i18n/es';
 
 /** Textos que necesita el armado del mensaje (para pasar a componentes cliente sin todo el diccionario). */
 export type ContactDict = Pick<Dictionary, 'contact' | 'services' | 'plans'>;
-import { CONTACT_LINE, HREFLANG, type Locale } from '@/i18n/config';
-import { BUSINESS, PRIVACY_POLICY, WHATSAPP, hasContactEmail, type CountryCode } from '@/data/business';
+import { HREFLANG, type Locale } from '@/i18n/config';
+import { BUSINESS, PRIVACY_POLICY, WHATSAPP_NUMBER, hasContactEmail } from '@/data/business';
 import { fmt } from './format';
 
 export const SERVICE_IDS = ['web', 'booking', 'store', 'apps', 'dashboards', 'automation', 'seo', 'maintenance'] as const;
@@ -67,8 +67,9 @@ export const EMPTY_CONTACT: ContactInput = {
 /* ------------------------------------------------------------------ */
 /* Ruteo                                                              */
 /* ------------------------------------------------------------------ */
-export const contactLineFor = (locale: Locale): CountryCode => CONTACT_LINE[locale];
-export const whatsappNumberFor = (locale: Locale) => WHATSAPP[contactLineFor(locale)].number;
+/** Número de WhatsApp para el idioma del sitio (hoy, el mismo para los tres). */
+// eslint-disable-next-line @typescript-eslint/no-unused-vars
+export const whatsappNumberFor = (locale: Locale) => WHATSAPP_NUMBER;
 
 export function whatsappUrl(number: string, text?: string) {
   const base = `https://wa.me/${number.replace(/\D/g, '')}`;

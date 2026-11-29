@@ -8,38 +8,38 @@ const legal: LegalContent = {
   privacy: {
     description: 'Qué datos recoge el sitio de Debal Studio, para qué se usan, con quién se comparten y cómo ejercer tus derechos en Venezuela y en Brasil.',
     intro:
-      'Esta política explica, en lenguaje claro, qué información recibo cuando usas este sitio, para qué la uso y qué derechos tienes. En resumen: solo recibo los datos que tú escribes en el formulario de contacto, y únicamente si decides enviarlo.',
+      'Esta política explica, en lenguaje claro, qué información recibimos cuando usas este sitio, para qué la usamos y qué derechos tienes. En resumen: solo recibimos los datos que tú escribes en el formulario de contacto, y únicamente si decides enviarlo.',
     sections: [
       {
         id: 'responsable',
         title: 'Quién es el responsable',
         blocks: [
-          'Debal Studio es el nombre comercial con el que Zahir Alfonso Mora presta servicios de diseño y desarrollo web como profesional independiente. Opera en Brasil (Manaus) y en Venezuela.',
-          'Zahir Alfonso Mora es el responsable de los datos que se reciben a través de este sitio. Para cualquier tema relacionado con tus datos personales, escribe a {email}.',
+          'Debal Studio es el nombre comercial con el que Zahir Alfonso El Debal Mora presta servicios de diseño y desarrollo web. Operamos en Brasil (Manaus) y en Venezuela.',
+          'Zahir Alfonso El Debal Mora es el responsable de los datos que se reciben a través de este sitio. Para cualquier tema relacionado con tus datos personales, escríbenos a {email}.',
         ],
       },
       {
         id: 'datos',
-        title: 'Qué datos recojo',
+        title: 'Qué datos recogemos',
         blocks: [
           'Solo los datos del formulario de contacto, y únicamente si lo envías:',
           [
             'Nombre (obligatorio).',
             'País y servicio que necesitas (obligatorios).',
             'Negocio o empresa, plazo deseado, plan de interés y si ya tienes web o dominio (opcionales).',
-            'Tu email (opcional; solo si quieres que te responda por email).',
+            'Tu email (opcional; solo si quieres que te respondamos por email).',
             'El mensaje que escribas.',
           ],
           'Si envías la consulta por email, se agregan automáticamente la fecha y hora del envío, el idioma del sitio y la versión de esta política que aceptaste. Esa información es el registro de tu consentimiento.',
-          'Si eliges WhatsApp, el sitio solo abre tu aplicación con el mensaje armado: el envío lo haces tú, desde tu cuenta, y el mensaje me llega como cualquier otro chat.',
-          'No uso cookies de seguimiento ni de publicidad (ver la Política de Cookies). Si el sitio mide visitas, lo hace con Cloudflare Web Analytics, que no usa cookies y solo muestra cifras agregadas.',
+          'Si eliges WhatsApp, el sitio solo abre tu aplicación con el mensaje armado: el envío lo haces tú, desde tu cuenta, y el mensaje nos llega como cualquier otro chat.',
+          'No usamos cookies de seguimiento ni de publicidad (ver la Política de Cookies). Si el sitio mide visitas, lo hace con Cloudflare Web Analytics, que no usa cookies y solo muestra cifras agregadas.',
         ],
       },
       {
         id: 'finalidad',
-        title: 'Para qué los uso',
+        title: 'Para qué los usamos',
         blocks: [
-          'Uso tus datos únicamente para responder tu consulta y, si lo pides, preparar una propuesta y un presupuesto. No los uso para enviarte publicidad, no los vendo y no los cedo a terceros con fines comerciales.',
+          'Usamos tus datos únicamente para responder tu consulta y, si lo solicitas, preparar una propuesta y un presupuesto. No los usamos para enviarte publicidad, no los vendemos y no los cedemos a terceros con fines comerciales.',
         ],
       },
       {
@@ -52,7 +52,7 @@ const legal: LegalContent = {
             'Artículo 60: protección de tu honor, vida privada, intimidad, propia imagen, confidencialidad y reputación, y límites al uso de la informática para garantizarlos.',
             'Ley Especial contra los Delitos Informáticos (2001), que sanciona, entre otras conductas, la violación de la privacidad de la data o información de carácter personal.',
           ],
-          'Trato tus datos con tu consentimiento, expresado al marcar la casilla "Acepto la Política de Privacidad" y enviar el formulario, y solo para la finalidad descrita arriba.',
+          'Tratamos tus datos con tu consentimiento, expresado al marcar la casilla "Acepto la Política de Privacidad" y enviar el formulario, y solo para la finalidad descrita arriba.',
         ],
       },
       {
@@ -69,23 +69,23 @@ const legal: LegalContent = {
       },
       {
         id: 'conservacion',
-        title: 'Cuánto tiempo los conservo',
+        title: 'Cuánto tiempo los conservamos',
         blocks: [
           [
-            'Si tu consulta no termina en una contratación, guardo tus datos hasta 12 meses desde el último contacto y después los elimino.',
-            'Si trabajamos juntos, los guardo mientras dure la relación y durante los plazos que exija la ley aplicable (por ejemplo, para facturación).',
+            'Si tu consulta no termina en una contratación, conservamos tus datos hasta 12 meses desde el último contacto y después los eliminamos.',
+            'Si trabajamos juntos, los conservamos mientras dure la relación y durante los plazos que exija la ley aplicable (por ejemplo, para facturación).',
           ],
-          'Puedes pedir que los elimine antes en cualquier momento (ver "Tus derechos").',
+          'Puedes pedir que los eliminemos antes en cualquier momento (ver "Tus derechos").',
         ],
       },
       {
         id: 'terceros',
         title: 'Con quién se comparten',
         blocks: [
-          'Para que el sitio funcione uso estos proveedores, que procesan solo lo necesario para prestar su servicio:',
+          'Para que el sitio funcione usamos estos proveedores, que procesan solo lo necesario para prestar su servicio:',
           [
-            'Web3Forms (Web3Creative, India): recibe el formulario cuando eliges "Enviar por email" y me lo reenvía por correo. Según su documentación, no guarda el contenido de los formularios, sus servidores están en Estados Unidos y sus registros técnicos, que pueden incluir datos como la dirección IP, se borran periódicamente.',
-            'Gmail (Google): es mi proveedor de correo electrónico. Recibe y almacena los mensajes que me envías por email y mis respuestas.',
+            'Web3Forms (Web3Creative, India): recibe el formulario cuando eliges "Enviar por email" y nos lo reenvía por correo. Según su documentación, no guarda el contenido de los formularios, sus servidores están en Estados Unidos y sus registros técnicos, que pueden incluir datos como la dirección IP, se borran periódicamente.',
+            'Gmail (Google): es nuestro proveedor de correo electrónico. Recibe y almacena los mensajes que nos envías por email y nuestras respuestas.',
             'WhatsApp (Meta): solo si eliges ese canal. El mensaje lo envías tú desde tu aplicación, con las condiciones de WhatsApp.',
             'Cloudflare: aloja el sitio y, si está activa, ofrece la analítica sin cookies (ver la Política de Cookies).',
           ],
@@ -95,7 +95,7 @@ const legal: LegalContent = {
         id: 'transferencias',
         title: 'Transferencia internacional de datos',
         blocks: [
-          'Web3Forms, Google y Cloudflare pueden procesar datos fuera de Brasil y de Venezuela, por ejemplo en Estados Unidos. Esas transferencias son necesarias para recibir y responder la consulta que me haces.',
+          'Web3Forms, Google y Cloudflare pueden procesar datos fuera de Brasil y de Venezuela, por ejemplo en Estados Unidos. Esas transferencias son necesarias para recibir y responder la consulta que nos haces.',
           'Para quienes están en Brasil, se realizan conforme al artículo 33 de la LGPD, en particular cuando son necesarias para las diligencias preliminares de un contrato que tú pides (inciso IX, en relación con el artículo 7, inciso V), y solo con proveedores que se dedican a prestar estos servicios de forma segura.',
         ],
       },
@@ -103,17 +103,17 @@ const legal: LegalContent = {
         id: 'derechos',
         title: 'Tus derechos',
         blocks: [
-          'Puedes pedirme en cualquier momento:',
+          'Puedes solicitarnos en cualquier momento:',
           [
-            'Confirmación y acceso: saber si tengo datos tuyos y cuáles son.',
+            'Confirmación y acceso: saber si tenemos datos tuyos y cuáles son.',
             'Actualización y rectificación: corregir datos inexactos, incompletos o desactualizados.',
-            'Eliminación o destrucción: que borre tus datos.',
-            'Información sobre con quién los comparto y sobre la posibilidad de no dar tu consentimiento y sus consecuencias.',
+            'Eliminación o destrucción: que borremos tus datos.',
+            'Información sobre con quién los compartimos y sobre la posibilidad de no dar tu consentimiento y sus consecuencias.',
             'Retiro del consentimiento y oposición.',
             'Si estás en Brasil, además: anonimización o bloqueo de datos innecesarios o excesivos, y portabilidad (LGPD, artículo 18).',
           ],
-          'Para ejercerlos, escribe a {email} desde el email que usaste o indicando los datos de tu consulta. Respondo dentro de los plazos que establece la ley aplicable.',
-          'Si estás en Brasil y consideras que no atendí bien tu pedido, puedes presentar un reclamo ante la Autoridad Nacional de Protección de Datos (ANPD). En Venezuela, puedes ejercer la acción de habeas data ante los tribunales, según el artículo 28 de la Constitución.',
+          'Para ejercerlos, escríbenos a {email} desde el email que usaste o indicando los datos de tu consulta. Respondemos dentro de los plazos que establece la ley aplicable.',
+          'Si estás en Brasil y consideras que no atendimos bien tu solicitud, puedes presentar un reclamo ante la Autoridad Nacional de Protección de Datos (ANPD). En Venezuela, puedes ejercer la acción de habeas data ante los tribunales, según el artículo 28 de la Constitución.',
         ],
       },
       {
@@ -126,13 +126,13 @@ const legal: LegalContent = {
       {
         id: 'menores',
         title: 'Menores de edad',
-        blocks: ['Este sitio está dirigido a negocios y profesionales. No recojo a sabiendas datos de menores de 18 años.'],
+        blocks: ['Este sitio está dirigido a negocios y profesionales. No recogemos a sabiendas datos de menores de 18 años.'],
       },
       {
         id: 'cambios',
         title: 'Cambios en esta política',
         blocks: [
-          'Si cambio esta política, publico la nueva versión en esta página con su número y fecha. Versión vigente: {version} ({date}).',
+          'Si cambiamos esta política, publicamos la nueva versión en esta página con su número y fecha. Versión vigente: {version} ({date}).',
         ],
       },
       {
@@ -149,9 +149,9 @@ const legal: LegalContent = {
       'Corto y claro: este sitio no usa cookies de seguimiento ni de publicidad. Solo guarda en tu navegador unos pocos datos esenciales para que funcione bien, y esos datos no salen de tu dispositivo.',
     sections: [
       {
-        id: 'que-no-uso',
-        title: 'Lo que no uso',
-        blocks: ['No uso Google Analytics, Google Tag Manager, píxeles de redes sociales ni cookies de publicidad o de perfilado.'],
+        id: 'que-no-usamos',
+        title: 'Lo que no usamos',
+        blocks: ['No usamos Google Analytics, Google Tag Manager, píxeles de redes sociales ni cookies de publicidad o de perfilado.'],
       },
       {
         id: 'almacenamiento',
@@ -189,7 +189,7 @@ const legal: LegalContent = {
       {
         id: 'contacto-cookies',
         title: 'Contacto',
-        blocks: ['Si tienes dudas sobre esta política, escribe a {email}.'],
+        blocks: ['Si tienes dudas sobre esta política, escríbenos a {email}.'],
       },
       {
         id: 'nota',
@@ -207,7 +207,7 @@ const legal: LegalContent = {
         id: 'uso',
         title: 'Uso del sitio',
         blocks: [
-          'Este sitio presenta los servicios de Debal Studio, el estudio de diseño y desarrollo web de Zahir Alfonso Mora. Puedes navegarlo libremente y usar el formulario para hacer consultas. Te pido no usarlo para enviar contenido ilegal, ofensivo o automatizado (spam).',
+          'Este sitio presenta los servicios de Debal Studio, el estudio de diseño y desarrollo web de Zahir Alfonso El Debal Mora. Puedes navegarlo libremente y usar el formulario para hacer consultas. Te pedimos no usarlo para enviar contenido ilegal, ofensivo o automatizado (spam).',
         ],
       },
       {
@@ -235,7 +235,7 @@ const legal: LegalContent = {
         id: 'responsabilidad',
         title: 'Limitación de responsabilidad',
         blocks: [
-          'Hago lo posible para que el sitio funcione bien y su información sea correcta, pero no puedo garantizar que esté siempre disponible o libre de errores.',
+          'Hacemos lo posible para que el sitio funcione bien y su información sea correcta, pero no podemos garantizar que esté siempre disponible o libre de errores.',
           'En la medida en que la ley lo permita, Debal Studio no responde por daños derivados del uso del sitio o de la imposibilidad de usarlo, salvo en casos de dolo o culpa grave. Esto no limita los derechos que la ley te reconozca como consumidor.',
         ],
       },
@@ -249,7 +249,7 @@ const legal: LegalContent = {
       {
         id: 'cambios-terminos',
         title: 'Cambios y contacto',
-        blocks: ['Puedo actualizar estas condiciones; la fecha de la última versión figura arriba. Por cualquier consulta, escribe a {email}.'],
+        blocks: ['Podemos actualizar estas condiciones; la fecha de la última versión figura arriba. Por cualquier consulta, escríbenos a {email}.'],
       },
       {
         id: 'nota',

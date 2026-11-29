@@ -6,7 +6,7 @@ Lo que sigue pendiente para dar el sitio por terminado. Marca cada ítem cuando 
 
 ## 1. Contenido
 
-- [ ] **Portafolio.** Está implementado pero oculto y sin proyectos. Cuando tengas proyectos publicados **con permiso del cliente**, agrégalos en [src/data/projects.ts](src/data/projects.ts) y pon `SHOW_PROJECTS = true` (ver README). El campo `country` del tipo `Project` todavía admite `'UY'`: cámbialo a `'VE' | 'BR' | 'other'` al cargar el primero.
+- [x] **Portafolio.** Activo en `/es/trabajos/` con Autoglass Parabrisas y Azes Barbería. Para sumar proyectos, ver el README ("Trabajos").
 - [ ] **Instagram.** Cuando exista la cuenta, completa `BUSINESS.instagram` y `BUSINESS.instagramHandle` en [src/data/business.ts](src/data/business.ts). El link aparece solo en el footer y en el JSON-LD.
 - [ ] **Intro del logo.** Está activa la versión con el giro del ícono "D" (`ICON_INTRO = true` en [src/components/intro/HeroLogo.tsx](src/components/intro/HeroLogo.tsx)). Con `false`, el hero muestra solo la palabra.
 
@@ -28,9 +28,9 @@ Cuando compres el dominio (pasos en el README):
 
 ## 4. Para revisar con un profesional
 
-Los textos legales están en [src/i18n/legal/](src/i18n/legal/), en los 3 idiomas, y terminan con la nota "Este documento es informativo y no reemplaza asesoría legal". Describen solo lo que el sitio hace de verdad, con la redacción más prudente posible. Versión vigente de la Política de Privacidad: **v2.0 (2026-11-27)**.
+Los textos legales están en [src/i18n/legal/](src/i18n/legal/), en los 3 idiomas, y terminan con la nota "Este documento es informativo y no reemplaza asesoría legal". Describen solo lo que el sitio hace de verdad, con la redacción más prudente posible. Versión vigente de la Política de Privacidad: **v2.1 (2026-11-29)**: voz de empresa, nombre completo del responsable y un solo WhatsApp.
 
-1. **Responsable.** Redactado: "Debal Studio es el nombre comercial con el que Zahir Alfonso Mora presta servicios… como profesional independiente". Confirmar si hay registro (por ejemplo, MEI o CNPJ en Brasil, RIF en Venezuela) y, si lo hay, agregarlo.
+1. **Responsable.** Redactado: "Debal Studio es el nombre comercial con el que Zahir Alfonso El Debal Mora presta servicios de diseño y desarrollo web". Confirmar si hay registro (por ejemplo, MEI o CNPJ en Brasil, RIF en Venezuela) y, si lo hay, agregarlo.
 
 2. **Venezuela.**
    - No hay ley integral de protección de datos. Redactado sobre la Constitución (art. 28, habeas data; art. 60, honor, vida privada, intimidad y límites al uso de la informática) y la Ley Especial contra los Delitos Informáticos (2001), que sanciona la violación de la privacidad de la data personal.

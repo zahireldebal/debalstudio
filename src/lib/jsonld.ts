@@ -1,4 +1,4 @@
-import { BUSINESS, SITE_URL, WHATSAPP, hasInstagram } from '@/data/business';
+import { BUSINESS, SITE_URL, WHATSAPP_NUMBER, hasInstagram } from '@/data/business';
 import { HREFLANG, homePath, type Locale } from '@/i18n/config';
 import { getDictionary } from '@/i18n';
 import { whatsappUrl } from './contact';
@@ -30,22 +30,15 @@ export function organizationJsonLd(locale: Locale) {
       { '@type': 'PostalAddress', addressCountry: 'VE' },
     ],
     founder: { '@type': 'Person', name: BUSINESS.owner },
-    contactPoint: [
-      {
-        '@type': 'ContactPoint',
-        contactType: 'sales',
-        areaServed: 'BR',
-        availableLanguage: ['pt-BR', 'es', 'en'],
-        url: whatsappUrl(WHATSAPP.BR.number),
-      },
-      {
-        '@type': 'ContactPoint',
-        contactType: 'sales',
-        areaServed: 'VE',
-        availableLanguage: ['es', 'en'],
-        url: whatsappUrl(WHATSAPP.VE.number),
-      },
-    ],
+    telephone: `+${WHATSAPP_NUMBER}`,
+    contactPoint: {
+      '@type': 'ContactPoint',
+      contactType: 'sales',
+      telephone: `+${WHATSAPP_NUMBER}`,
+      areaServed: ['BR', 'VE'],
+      availableLanguage: ['es', 'pt-BR', 'en'],
+      url: whatsappUrl(WHATSAPP_NUMBER),
+    },
     sameAs: hasInstagram() ? [BUSINESS.instagram] : undefined,
     knowsAbout: d.services.items.map((s) => s.title),
   };
