@@ -113,7 +113,7 @@ test.describe('reducir movimiento', () => {
 test('la página de trabajos muestra los proyectos con su enlace', async ({ page }) => {
   await page.goto('/es/trabajos/');
   await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
-  for (const [name, url] of [['Autoglass Parabrisas', 'https://autoglass.com.uy/'], ['Azes Barbería', 'https://azesbarberia.zahireldebal.workers.dev/']] as const) {
+  for (const [name, url] of [['Autoglass Parabrisas', 'https://autoglass.com.uy/'], ['Azes Barbería', 'https://azesbarberia.zahireldebal.workers.dev/'], ['Lo de Juan y Cristina', 'https://lodejuanycristina.zahireldebal.workers.dev/']] as const) {
     await expect(page.getByRole('heading', { name })).toBeVisible();
     await expect(page.locator(`a[href="${url}"]`)).toHaveCount(1);
   }

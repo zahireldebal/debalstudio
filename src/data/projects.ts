@@ -59,6 +59,24 @@ export const PROJECTS: Project[] = [
       en: 'Website for a barbershop in Spanish, English and Portuguese, with online booking integrated with Fresha, services and prices, team and products.',
     },
   },
+  {
+    id: 'lodejuan',
+    name: 'Lo de Juan y Cristina',
+    url: 'https://lodejuanycristina.zahireldebal.workers.dev/',
+    image: '/projects/lodejuan.webp',
+    imageSmall: '/projects/lodejuan-800.webp',
+    year: 2026,
+    tags: {
+      es: ['Sitio web', 'Carta y pastas', 'Modo claro y oscuro'],
+      pt: ['Site', 'Cardápio e massas', 'Modo claro e escuro'],
+      en: ['Website', 'Menu and pasta', 'Light and dark mode'],
+    },
+    description: {
+      es: 'Sitio web para un restaurante de campo especializado en pastas artesanales, en español e inglés, con la carta, pastas a domicilio, galería, eventos, cómo llegar y contacto por WhatsApp.',
+      pt: 'Site para um restaurante de campo especializado em massas artesanais, em espanhol e inglês, com cardápio, massas para entrega, galeria, eventos, como chegar e contato pelo WhatsApp.',
+      en: 'Website for a countryside restaurant specializing in handmade pasta, in Spanish and English, with the menu, pasta delivery, gallery, events, directions and WhatsApp contact.',
+    },
+  },
 ];
 
 export const projectsVisible = () => SHOW_PROJECTS && PROJECTS.length > 0;
